@@ -1,6 +1,6 @@
-# flutter_application_1
+# pharmcy
 
-A new Flutter project.
+A  Flutter project.
 
 ## Getting Started
 
